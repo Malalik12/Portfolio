@@ -1,6 +1,6 @@
 import { motion } from "motion/react";
 import { GraduationCap, Briefcase, User } from "lucide-react";
-import profileImg from "../assets/pic.jpg";
+import profileImg from "../assets/Malaika.jpg";
 
 const education = [
   {
